@@ -27,7 +27,7 @@ Built using Django’s built-in authentication framework with a modern UI.
 ---
 
 ## 📂 Project Structure
-"""
+""""
 django-auth-system/
 │
 ├── auth_system/
@@ -46,5 +46,5 @@ django-auth-system/
 │
 ├── manage.py
 └── README.md
-"""
+""""
 
