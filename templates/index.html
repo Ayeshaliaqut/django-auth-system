@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div style="
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+">
+    <h2>Welcome</h2>
+    <p style="margin-top: 1rem; color: #374151;">
+        You are successfully logged in.
+        This is your dashboard.
+    </p>
+
+    <br>
+
+    <a href="{% url 'logout' %}" style="
+        display: inline-block;
+        padding: 0.6rem 1.2rem;
+        background: #ef4444;
+        color: #ffffff;
+        text-decoration: none;
+        border-radius: 6px;
+    ">
+        Logout
+    </a>
+</div>
+{% endblock %}

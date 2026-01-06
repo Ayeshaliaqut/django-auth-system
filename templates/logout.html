@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Logged Out{% endblock %}
+
+{% block content %}
+<div style="
+    min-height: calc(100vh - 200px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+">
+    <div style="
+        background:#ffffff;
+        padding:2.5rem;
+        border-radius:10px;
+        text-align:center;
+        box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    ">
+        <h2>You are logged out</h2>
+
+        <p style="margin:1rem 0; color:#374151;">
+            Your session has ended safely.
+        </p>
+
+        <a href="{% url 'login' %}" style="
+            color:#4f46e5;
+            text-decoration:none;
+            font-weight:500;
+        ">
+            Login again
+        </a>
+    </div>
+</div>
+{% endblock %}
